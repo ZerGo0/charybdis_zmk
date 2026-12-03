@@ -19,13 +19,13 @@
 ---
 include:
   # QWERTY BT - Now using official ZMK main branch with pointer support
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: charybdis_left
     keymap: qwerty
     format: bt
     artifact-name: charybdis_qwerty_left
     cmake-args: -DCONFIG_ZMK_POINTING=y
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: charybdis_right
     keymap: qwerty
     format: bt
@@ -34,7 +34,7 @@ include:
     cmake-args: -DCONFIG_ZMK_POINTING=y
 
   # Firmware Reset
-  - board: nice_nano_v2
+  - board: nice_nano//zmk
     shield: settings_reset
     format: reset
     artifact-name: firmware_reset_nano_v2
