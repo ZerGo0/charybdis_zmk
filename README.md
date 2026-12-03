@@ -14,6 +14,16 @@
 
 ![keymap images](keymap-drawer/charybdis.svg)
 
+## Battery Levels
+
+macOS only shows the right half's battery. To see both halves, run:
+
+```sh
+./scripts/battery.swift
+```
+
+The keyboard must be connected over Bluetooth, and your terminal needs Bluetooth access.
+
 ## Credits
 
 - [nophramel](https://github.com/nophramel)
